@@ -1,9 +1,9 @@
-name = "Proofs"
+name = "intro-to-lean"
 version = "0.1.0"
-defaultTargets = ["Proofs"]
+defaultTargets = ["IntroToLean"]
 
 [[lean_lib]]
-name = "Proofs"
+name = "IntroToLean"
 
 [[lean_lib]]
 name = "Playground"

@@ -1,14 +1,14 @@
-# proofs
+# intro-to-lean
 
-Machine-checked proofs in Lean 4.
+Machine-checked proofs in Lean 4, written while learning the language, its logic and Mathlib.
 
 ## Layout
 
 | Path                  | Contents                                                      |
 | --------------------- | ------------------------------------------------------------- |
-| `Proofs/`             | The `Proofs` library; `Proofs.lean` is its root               |
+| `IntroToLean/`        | The `IntroToLean` library; `IntroToLean.lean` is its root     |
 | `Playground/`         | Scratch experiments, where unfinished proofs are fine         |
-| `lakefile.toml`       | Lake libraries; only `Proofs` is a default target             |
+| `lakefile.toml`       | Lake libraries; only `IntroToLean` is a default target        |
 | `lean-toolchain`      | Pinned Lean compiler version                                  |
 
 ## Usage
@@ -18,13 +18,13 @@ by `lean-toolchain` and fetched by elan on first use.
 
 ```sh
 nix develop                            # or let direnv load it via .envrc
-lake build                             # build Proofs
+lake build                             # build IntroToLean
 lake build Playground                  # build every file in Playground/
 lake env lean Playground/Basics.lean   # check a single file
 ```
 
-A new module under `Proofs/` needs an `import Proofs.<Name>` line in
-`Proofs.lean` to be part of the default build. Files in `Playground/` are picked
+A new module under `IntroToLean/` needs an `import IntroToLean.<Name>` line in
+`IntroToLean.lean` to be part of the default build. Files in `Playground/` are picked
 up automatically.
 
 Once Mathlib is a dependency, run `lake exe cache get` before the first build:
